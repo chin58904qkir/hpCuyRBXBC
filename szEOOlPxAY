@@ -1,0 +1,7 @@
+import random
+
+answers = ["Yes", "No", "Maybe", "Try again later", "It is certain",
+           "Outlook not so good", "Cannot predict now", "Most likely",
+           "Signs point to yes", "Better not tell you now", "Don't count on it"]
+
+print(random.choice(answers))
